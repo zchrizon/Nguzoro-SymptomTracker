@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Nguzoro Symptom Tracker</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <h1>Dr. Nguzoro Symptom Tracker</h1>
+            </div>
+            <p class="tagline">Check your symptoms and get guidance on next steps</p>
+        </header>
+
+        <main>
+            <div id="welcome-screen" class="screen active">
+                <div class="card">
+                    <h2>Welcome to Dr. Nguzoro Symptom Tracker</h2>
+                    <p>This tool helps you understand your symptoms and provides guidance on potential conditions and care urgency.</p>
+                    <p class="disclaimer">Note: This is not a substitute for professional medical advice. Always consult with a healthcare provider for proper diagnosis and treatment.</p>
+                    <button id="start-btn" class="btn primary-btn">Start Symptom Check</button>
+                </div>
+            </div>
+
+            <div id="questionnaire-screen" class="screen">
+                <div class="card">
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress" id="progress-bar"></div>
+                        </div>
+                        <span id="progress-text">Question 1 of 5</span>
+                    </div>
+                    
+                    <div id="question-container">
+                        <!-- Questions will be dynamically inserted here -->
+                    </div>
+
+                    <div class="button-group">
+                        <button id="back-btn" class="btn secondary-btn">Back</button>
+                        <button id="next-btn" class="btn primary-btn">Next</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="results-screen" class="screen">
+                <div class="card">
+                    <h2>Your Results</h2>
+                    <div class="user-info-summary" id="user-info-summary">
+                        <!-- User info summary will be inserted here -->
+                    </div>
+                    
+                    <div class="urgency-indicator">
+                        <h3>Care Urgency</h3>
+                        <div id="urgency-level" class="urgency-level">
+                            <!-- Urgency level will be inserted here -->
+                        </div>
+                    </div>
+                    
+                    <div class="potential-conditions">
+                        <h3>Potential Conditions</h3>
+                        <ul id="conditions-list">
+                            <!-- Conditions will be inserted here -->
+                        </ul>
+                    </div>
+                    
+                    <div class="recommendations">
+                        <h3>Recommendations</h3>
+                        <p id="recommendations-text"></p>
+                    </div>
+                    
+                    <div class="disclaimer">
+                        <p><strong>Important:</strong> This information is not a medical diagnosis. The results are based on the symptoms you reported and should be discussed with a healthcare professional.</p>
+                    </div>
+                    
+                    <button id="restart-btn" class="btn primary-btn">Start New Check</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Dr. Nguzoro Symptom Tracker. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
